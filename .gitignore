@@ -1,0 +1,30 @@
+
+# Build outputs
+bin/
+obj/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Local configuration and secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Database backups
+*.bak
+*.dump
+
+# Operating system files
+.DS_Store
+Thumbs.db
